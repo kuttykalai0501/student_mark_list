@@ -1,0 +1,27 @@
+students=[]
+while True:
+    stu_name=input(("Enter the student name"))
+    Mark1=int(input("Enter the Mark 1"))
+    Mark2=int(input("Enter the Mark 2"))
+    Mark3=int(input("Enter the Mark 3"))
+    total=Mark1+Mark2+Mark3
+    average=total/3
+    print("average",average)
+    if average>85:
+        grade = "A"
+    elif average>65:
+        grade = "B"
+    elif average>45:
+        grade = "C"
+    else:
+        grade = "Fail"
+    student=[stu_name,Mark1,Mark2,Mark3,total,average]
+    students.append(student)
+    print("\nstudent name:",stu_name)
+    print("Total Mark:",total)
+    print("Average Mark:",average)
+    print("Grade:",grade)
+    choice=input("\nDo you want to other students?(yes/no)")
+    if choice.lower() !="yes":
+        break
+    print(students)
